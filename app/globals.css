@@ -49,6 +49,19 @@ mark{background:var(--gold-soft);color:var(--ink);padding:.02em .2em;border-radi
 .covers{margin:1.75rem 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem .5rem;max-width:30rem}
 .covers li{padding:.3rem .75rem;border:1px solid var(--line);border-radius:99px;background:var(--sand);font-size:.85rem;font-weight:500;color:var(--terra-ink)}
 
+/* ---------- Guide preview card (shown when chatbot is hidden) ---------- */
+.guide-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:1.5rem;overflow:hidden;box-shadow:0 2rem 3.5rem -2rem rgba(106,32,25,.45)}
+.soon-badge{flex:none;padding:.35rem .75rem;border:1px solid rgba(205,168,100,.6);border-radius:99px;color:var(--gold);font:600 .72rem/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase}
+.guide-card-body{padding:1.5rem;background:var(--sand);display:flex;flex-direction:column;gap:1.15rem}
+.guide-card-body h3{margin:0;font:400 1.75rem/1.15 var(--f-display);color:var(--ink)}
+.guide-card-lead{margin:0;font-size:.98rem;line-height:1.55;color:var(--muted)}
+.guide-card-list{margin:0;padding:0;list-style:none;display:grid;gap:.65rem}
+.guide-card-list li{display:flex;align-items:flex-start;gap:.75rem;padding:.75rem .9rem;border:1px solid var(--line);border-radius:.9rem;background:var(--paper);font-size:.94rem;font-weight:500;line-height:1.4;color:var(--ink)}
+.guide-card-routine>div{background:var(--paper);border:1px solid var(--line)}
+.guide-card-routine ol{margin:0;padding-left:1.15rem}
+.guide-card-routine li+li{margin-top:.3rem}
+.guide-card-routine li::marker{color:var(--terra)}
+
 /* ---------- Chat ---------- */
 .chat{display:flex;flex-direction:column;height:41rem;height:min(41rem,calc(100svh - 2rem));min-height:30rem;background:var(--paper);border:1px solid var(--line);border-radius:1.5rem;overflow:hidden;box-shadow:0 2rem 3.5rem -2rem rgba(106,32,25,.45)}
 .chat-head{display:flex;align-items:center;gap:.85rem;padding:1rem 1.15rem;background:var(--ox);color:var(--cream)}
@@ -110,13 +123,24 @@ mark{background:var(--gold-soft);color:var(--ink);padding:.02em .2em;border-radi
 .vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---------- Footer ---------- */
-.foot{background:var(--ox-950);color:var(--cream);padding-block:clamp(2.25rem,5vw,3.5rem)}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:1.25rem 3rem;justify-content:space-between;align-items:flex-end}
+.foot{background:var(--ox-950);color:var(--cream);padding-block:clamp(2.5rem,5vw,3.75rem) clamp(1.75rem,3vw,2.5rem)}
+.foot-grid{display:grid;gap:2rem clamp(2rem,4vw,3.5rem);grid-template-columns:minmax(0,1fr)}
+@media (min-width:42rem){.foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-brand{grid-column:1 / -1}}
+@media (min-width:60rem){.foot-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.25fr)}.foot-brand{grid-column:auto}}
 .foot .mark{font:800 clamp(2.4rem,6vw,3.6rem)/1 var(--f-mark);color:var(--gold);letter-spacing:-.02em}
-.foot p{margin:.5rem 0 0;max-width:24rem;font-size:.92rem;color:rgba(255,249,244,.76)}
-.foot .right{text-align:right}
-.foot .right p{margin-left:auto}
-@media (max-width:40rem){.foot .right{text-align:left}.foot .right p{margin-left:0}}
+.foot p{margin:.6rem 0 0;max-width:22rem;font-size:.92rem;color:rgba(255,249,244,.76)}
+.foot-head{margin:0 0 .85rem;font:600 .76rem/1 var(--f-body);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.foot-list{margin:0;padding:0;list-style:none;display:grid;gap:.45rem;font-size:.88rem;line-height:1.5;color:rgba(255,249,244,.78)}
+.foot-label{color:rgba(255,249,244,.6)}
+.foot-address{font-style:normal}
+.foot-address p{margin:.35rem 0 0;max-width:26rem;font-size:.88rem;line-height:1.55;color:rgba(255,249,244,.78)}
+.foot-address p:first-child{margin-top:0}
+.foot-address strong{font-weight:600;color:var(--cream)}
+.foot a{text-decoration:underline;text-decoration-color:rgba(205,168,100,.45);text-underline-offset:.2em;overflow-wrap:anywhere}
+.foot a:hover{color:var(--gold);text-decoration-color:var(--gold)}
+.foot-bottom{margin-top:clamp(2rem,4vw,2.75rem);padding-top:1.25rem;border-top:1px solid rgba(205,168,100,.2);display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;align-items:baseline}
+.foot-bottom p{margin:0;max-width:36rem;font-size:.82rem;color:rgba(255,249,244,.62)}
+.foot-bottom .foot-copy{white-space:nowrap}
 
 @media (max-width:30rem){
   .msg{max-width:100%}
