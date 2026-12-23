@@ -49,18 +49,9 @@ mark{background:var(--gold-soft);color:var(--ink);padding:.02em .2em;border-radi
 .covers{margin:1.75rem 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.4rem .5rem;max-width:30rem}
 .covers li{padding:.3rem .75rem;border:1px solid var(--line);border-radius:99px;background:var(--sand);font-size:.85rem;font-weight:500;color:var(--terra-ink)}
 
-/* ---------- Guide preview card (shown when chatbot is hidden) ---------- */
-.guide-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:1.5rem;overflow:hidden;box-shadow:0 2rem 3.5rem -2rem rgba(106,32,25,.45)}
-.soon-badge{flex:none;padding:.35rem .75rem;border:1px solid rgba(205,168,100,.6);border-radius:99px;color:var(--gold);font:600 .72rem/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase}
-.guide-card-body{padding:1.5rem;background:var(--sand);display:flex;flex-direction:column;gap:1.15rem}
-.guide-card-body h3{margin:0;font:400 1.75rem/1.15 var(--f-display);color:var(--ink)}
-.guide-card-lead{margin:0;font-size:.98rem;line-height:1.55;color:var(--muted)}
-.guide-card-list{margin:0;padding:0;list-style:none;display:grid;gap:.65rem}
-.guide-card-list li{display:flex;align-items:flex-start;gap:.75rem;padding:.75rem .9rem;border:1px solid var(--line);border-radius:.9rem;background:var(--paper);font-size:.94rem;font-weight:500;line-height:1.4;color:var(--ink)}
-.guide-card-routine>div{background:var(--paper);border:1px solid var(--line)}
-.guide-card-routine ol{margin:0;padding-left:1.15rem}
-.guide-card-routine li+li{margin-top:.3rem}
-.guide-card-routine li::marker{color:var(--terra)}
+/* ---------- Guide photo (shown when chatbot is hidden) ---------- */
+.guide-photo{margin:0;border-radius:1.5rem;overflow:hidden;border:1px solid var(--line);background:var(--sand);box-shadow:0 2rem 3.5rem -2rem rgba(106,32,25,.45);aspect-ratio:4 / 5;max-height:42rem;width:100%}
+.guide-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
 
 /* ---------- Chat ---------- */
 .chat{display:flex;flex-direction:column;height:41rem;height:min(41rem,calc(100svh - 2rem));min-height:30rem;background:var(--paper);border:1px solid var(--line);border-radius:1.5rem;overflow:hidden;box-shadow:0 2rem 3.5rem -2rem rgba(106,32,25,.45)}
